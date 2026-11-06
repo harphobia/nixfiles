@@ -17,7 +17,11 @@
 		self.nixosModules.steam
 		self.nixosModules.tlp
 		self.nixosModules.utils
-		self.nixosModules.vm
+		self.nixosModules.firewall
+        
+        self.nixosModules.vm
+            #self.nixosModules.vm-passthrough
+            #self.nixosModules.vm-looking-glass
     ];
 
 	nixpkgs.overlays = [

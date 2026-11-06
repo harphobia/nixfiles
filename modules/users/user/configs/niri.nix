@@ -59,7 +59,12 @@
 
 			overview.backdrop-color = "#0e0e0e";
 
-			gestures.hot-corners.enable = false;
+            gestures.hot-corners = {
+                top-left = false;
+                top-right = false;
+                bottom-left= false;
+                bottom-right = false;
+            };
 
 			spawn-at-startup = [
 				{ command = [ "swayidle" "-w" "timeout" "600" "niri msg action power-off-monitors" "resume" "niri msg action power-on-monitors" ]; }
@@ -285,6 +290,7 @@
 			};
 			debug = {
 				render-drm-device = "/dev/dri/renderD128"; 
+                ignore-drm-device = "/dev/dri/renderD129";
 			};
 		};
 	};
